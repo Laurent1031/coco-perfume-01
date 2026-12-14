@@ -12,13 +12,13 @@ Mademoiselle, built from its public notes.
 ## How it works
 
 Running `main.py` writes the recipe to `/output/entry.txt` as UTF-8
-(791 characters, inside the 800-character gate). No input files, no
+(778 characters, inside the 800-character gate). No input files, no
 dependencies beyond the Python standard library.
 
 ## The blend
 
 An original inspired-by roller-bottle blend, layered in wearing order:
-patchouli, vetiver, vanilla and white musk anchor the base; rose,
-jasmine and a touch of lychee form the heart; bergamot and sweet orange
+patchouli, vetiver, vanilla and white musk anchor the base; May rose,
+jasmine and a touch of lychee form the heart; bergamot and Sicilian orange
 go in last so the citrus sparkle stays bright. Five minutes to mix,
-48 hours to rest, and two one-drop fixes for sharp or sweet.
+1 hour to rest, and two one-drop fixes for sharp or sweet.

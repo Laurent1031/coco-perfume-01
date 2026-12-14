@@ -9,15 +9,15 @@ import os
 RECIPE = (
     "Mademoiselle at Home (10 ml roller, inspired by Coco Mademoiselle)\n"
     "You need: a 10 ml roller bottle, fractionated coconut oil, and small "
-    "fragrance-oil bottles: bergamot, sweet orange, rose, jasmine, lychee, "
-    "patchouli, vetiver, vanilla, white musk.\n"
+    "fragrance-oil bottles: bergamot, Sicilian orange, May rose, jasmine, "
+    "lychee, patchouli, vetiver, vanilla, white musk.\n"
     "1. Base first: 4 drops patchouli, 2 vetiver, 3 vanilla, 4 white musk.\n"
-    "2. Heart: 5 drops rose, 4 jasmine, 2 lychee for the fruity sparkle.\n"
-    "3. Top last: 6 drops bergamot, 4 sweet orange (Sicilian-orange brightness).\n"
+    "2. Heart: 5 drops May rose, 4 jasmine, 2 lychee for the fruity sparkle.\n"
+    "3. Top last: 6 drops bergamot, 4 Sicilian orange.\n"
     "4. Fill to the shoulder with coconut oil, cap, roll between palms 30 seconds.\n"
-    "5. Rest 48 hours in a dark drawer, shaking once a day; wear on pulse points.\n"
+    "5. Rest 1 hour in a dark drawer, then wear on pulse points — no long wait.\n"
     "Too sharp? Add 2 drops vanilla. Too sweet? One more drop patchouli. "
-    "Citrus sparkles, rose-jasmine blooms, patchouli-musk lingers — "
+    "Citrus sparkles, May rose-jasmine blooms, patchouli-musk lingers — "
     "the Mademoiselle arc, mixed in five minutes."
 )
 
